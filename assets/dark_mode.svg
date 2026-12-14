@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 468" width="100%" role="img" aria-label="rafaelcnoleto@github GitHub neofetch profile">
+  <defs>
+    <style>
+      text { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13.5px; }
+      .title { font-size: 12.5px; font-weight: 600; }
+      .bold { font-weight: 700; }
+      .ascii { font-size: 13px; }
+    </style>
+  </defs>
+
+  <!-- Terminal window -->
+  <rect x="1" y="1" width="918" height="466" rx="12" ry="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <path d="M 1 13 A 12 12 0 0 1 13 1 L 907 1 A 12 12 0 0 1 919 13 L 919 36 L 1 36 Z" fill="#161b22"/>
+  <line x1="1" y1="36" x2="919" y2="36" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Window controls -->
+  <circle cx="22" cy="18.5" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18.5" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="18.5" r="6" fill="#27c93f"/>
+  <text x="460" y="23" text-anchor="middle" class="title" fill="#8b949e" xml:space="preserve">rafaelcnoleto@github: ~ — neofetch</text>
+
+  <!-- Command prompt -->
+  <text x="26" y="62" xml:space="preserve"><tspan class="bold" fill="#3fb950">rafaelcnoleto@github</tspan><tspan fill="#8b949e">:</tspan><tspan class="bold" fill="#58a6ff">~</tspan><tspan fill="#c9d1d9">$ neofetch --github</tspan></text>
+
+  <!-- Left column: ASCII art -->
+  <text x="26" y="94" class="ascii" fill="#58a6ff" xml:space="preserve">    .------------------------.    </text>
+  <text x="26" y="114" class="ascii" fill="#79c0ff" xml:space="preserve">  .&apos;   ____________________   &apos;.  </text>
+  <text x="26" y="134" class="ascii" fill="#58a6ff" xml:space="preserve"> /   .&apos;                    &apos;.   \ </text>
+  <text x="26" y="154" class="ascii" fill="#79c0ff" xml:space="preserve"> |  |      .----------.      |  | </text>
+  <text x="26" y="174" class="ascii" fill="#58a6ff" xml:space="preserve"> |  |     /   .----.   \     |  | </text>
+  <text x="26" y="194" class="ascii" fill="#79c0ff" xml:space="preserve"> |  |     |  |      |  |     |  | </text>
+  <text x="26" y="214" class="ascii" fill="#58a6ff" xml:space="preserve"> |  |    .--------------.    |  | </text>
+  <text x="26" y="234" class="ascii" fill="#79c0ff" xml:space="preserve"> |  |    |  &gt;_ RED/DEV  |    |  | </text>
+  <text x="26" y="254" class="ascii" fill="#58a6ff" xml:space="preserve"> |  |    |  [########]  |    |  | </text>
+  <text x="26" y="274" class="ascii" fill="#79c0ff" xml:space="preserve"> |  |    &apos;--------------&apos;    |  | </text>
+  <text x="26" y="294" class="ascii" fill="#58a6ff" xml:space="preserve"> |  |                        |  | </text>
+  <text x="26" y="314" class="ascii" fill="#79c0ff" xml:space="preserve">  \  \   nmap | burp | py   /  /  </text>
+  <text x="26" y="334" class="ascii" fill="#58a6ff" xml:space="preserve">   \  &apos;.                  .&apos;  /   </text>
+  <text x="26" y="354" class="ascii" fill="#79c0ff" xml:space="preserve">    &apos;.  &apos;-.            .-&apos;  .&apos;    </text>
+  <text x="26" y="374" class="ascii" fill="#58a6ff" xml:space="preserve">      &apos;.   &apos;-.      .-&apos;   .&apos;      </text>
+  <text x="26" y="394" class="ascii" fill="#79c0ff" xml:space="preserve">        &apos;-.   &apos;-..-&apos;   .-&apos;        </text>
+  <text x="26" y="414" class="ascii" fill="#58a6ff" xml:space="preserve">           &apos;-.      .-&apos;           </text>
+  <text x="26" y="434" class="ascii" fill="#79c0ff" xml:space="preserve">              &apos;-..-&apos;              </text>
+
+  <!-- Right column: Profile & GitHub stats -->
+  <text x="344" y="94" class="bold" fill="#58a6ff" xml:space="preserve">rafaelcnoleto<tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">github</tspan></text>
+  <text x="344" y="114" fill="#30363d" xml:space="preserve">----------------------------</text>
+  <text x="344" y="134" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Name     </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">Rafael de Castro Noleto</tspan></text>
+  <text x="344" y="154" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Role     </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">Red Team &amp; Offensive Sec · IT Intern &amp; CS Student</tspan></text>
+  <text x="344" y="174" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Focus    </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">Red Team, Pentesting, AppSec &amp; Software Dev</tspan></text>
+  <text x="344" y="194" xml:space="preserve"><tspan class="bold" fill="#58a6ff">SecTools </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">Wireshark, Nmap, Burp Suite, Python Scripts</tspan></text>
+  <text x="344" y="214" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Languages</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">Python, SQL, Java, TypeScript, JS, C/C++</tspan></text>
+  <text x="344" y="234" xml:space="preserve"><tspan class="bold" fill="#58a6ff">DevTools </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">React, Vite, Docker, Linux, Git, MySQL/Postgres</tspan></text>
+  <text x="344" y="254" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Interests</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">Red Team Ops, Pentest, Automation &amp; Efficient Systems</tspan></text>
+  <text x="344" y="274" fill="#8b949e" xml:space="preserve">-- GitHub Metrics --------------------</text>
+  <text x="344" y="294" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Uptime   </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">3 years, 7 months</tspan></text>
+  <text x="344" y="314" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Repos    </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">18 public</tspan></text>
+  <text x="344" y="334" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Commits  </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">Sync via Action (needs token)</tspan></text>
+  <text x="344" y="354" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Stars    </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">0 total</tspan></text>
+  <text x="344" y="374" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Followers</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">4 followers · 2 following</tspan></text>
+  <text x="344" y="394" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Top Langs</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">Java 76.5% · TypeScript 11.8% · JavaScript 11.8%</tspan></text>
+
+  <!-- Terminal color palette bar -->
+  <rect x="344" y="412" width="26" height="14" rx="2" fill="#21262d"/>
+  <rect x="374" y="412" width="26" height="14" rx="2" fill="#ff7b72"/>
+  <rect x="404" y="412" width="26" height="14" rx="2" fill="#3fb950"/>
+  <rect x="434" y="412" width="26" height="14" rx="2" fill="#d29922"/>
+  <rect x="464" y="412" width="26" height="14" rx="2" fill="#58a6ff"/>
+  <rect x="494" y="412" width="26" height="14" rx="2" fill="#bc8cff"/>
+  <rect x="524" y="412" width="26" height="14" rx="2" fill="#39c5cf"/>
+  <rect x="554" y="412" width="26" height="14" rx="2" fill="#b1bac4"/>
+  <rect x="344" y="430" width="26" height="14" rx="2" fill="#6e7681"/>
+  <rect x="374" y="430" width="26" height="14" rx="2" fill="#ffa198"/>
+  <rect x="404" y="430" width="26" height="14" rx="2" fill="#56d364"/>
+  <rect x="434" y="430" width="26" height="14" rx="2" fill="#e3b341"/>
+  <rect x="464" y="430" width="26" height="14" rx="2" fill="#79c0ff"/>
+  <rect x="494" y="430" width="26" height="14" rx="2" fill="#d2a8ff"/>
+  <rect x="524" y="430" width="26" height="14" rx="2" fill="#56d4dd"/>
+  <rect x="554" y="430" width="26" height="14" rx="2" fill="#f0f6fc"/>
+</svg>

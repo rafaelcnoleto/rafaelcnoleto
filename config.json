@@ -1,0 +1,83 @@
+{
+  "username": "rafaelcnoleto",
+  "host": "github",
+  "name": "Rafael de Castro Noleto",
+  "title": "Red Team & Offensive Sec · IT Intern & CS Student",
+  "focus": "Red Team, Pentesting, AppSec & Software Dev",
+  "sec_tools": [
+    "Wireshark",
+    "Nmap",
+    "Burp Suite",
+    "Python Scripts"
+  ],
+  "languages": [
+    "Python",
+    "SQL",
+    "Java",
+    "TypeScript",
+    "JS",
+    "C/C++"
+  ],
+  "dev_tools": [
+    "React",
+    "Vite",
+    "Docker",
+    "Linux",
+    "Git",
+    "MySQL/Postgres"
+  ],
+  "interests": "Red Team Ops, Pentest, Automation & Efficient Systems",
+  "ascii_mode": "static",
+  "avatar_path": "assets/avatar.png",
+  "avatar_url": "https://avatars.githubusercontent.com/u/132408446?v=4",
+  "ascii_width": 34,
+  "ascii_height": 18,
+  "ascii_charset": "@%#*+=-:. ",
+  "static_ascii": [
+    "    .------------------------.    ",
+    "  .'   ____________________   '.  ",
+    " /   .'                    '.   \\ ",
+    " |  |      .----------.      |  | ",
+    " |  |     /   .----.   \\     |  | ",
+    " |  |     |  |      |  |     |  | ",
+    " |  |    .--------------.    |  | ",
+    " |  |    |  >_ RED/DEV  |    |  | ",
+    " |  |    |  [########]  |    |  | ",
+    " |  |    '--------------'    |  | ",
+    " |  |                        |  | ",
+    "  \\  \\   nmap | burp | py   /  /  ",
+    "   \\  '.                  .'  /   ",
+    "    '.  '-.            .-'  .'    ",
+    "      '.   '-.      .-'   .'      ",
+    "        '-.   '-..-'   .-'        ",
+    "           '-.      .-'           ",
+    "              '-..-'              "
+  ],
+  "links": {
+    "github": "https://github.com/rafaelcnoleto",
+    "linkedin": "https://www.linkedin.com/in/rafael-de-castro-26bab0233/",
+    "email": "rafael89564@gmail.com"
+  },
+  "fallback_stats": {
+    "public_repos": 18,
+    "commits_last_year": null,
+    "total_stars": 0,
+    "followers": 4,
+    "following": 2,
+    "top_languages": [
+      {
+        "name": "Java",
+        "pct": 76.5
+      },
+      {
+        "name": "TypeScript",
+        "pct": 11.8
+      },
+      {
+        "name": "JavaScript",
+        "pct": 11.8
+      }
+    ],
+    "created_at": "2023-05-02T22:31:30Z"
+  }
+}
