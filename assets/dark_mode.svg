@@ -5,7 +5,7 @@
       text { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13.5px; }
       .title { font-size: 12.5px; font-weight: 600; }
       .bold { font-weight: 700; }
-      .ascii { font-size: 13px; }
+      .ascii { font-size: 13px; font-weight: 600; }
     </style>
   </defs>
 
@@ -24,24 +24,29 @@
   <text x="26" y="62" xml:space="preserve"><tspan class="bold" fill="#3fb950">rafaelcnoleto@github</tspan><tspan fill="#8b949e">:</tspan><tspan class="bold" fill="#58a6ff">~</tspan><tspan fill="#c9d1d9">$ neofetch --github</tspan></text>
 
   <!-- Left column: ASCII art -->
-  <text x="26" y="94" class="ascii" fill="#58a6ff" xml:space="preserve">    .------------------------.    </text>
-  <text x="26" y="114" class="ascii" fill="#79c0ff" xml:space="preserve">  .&apos;   ____________________   &apos;.  </text>
-  <text x="26" y="134" class="ascii" fill="#58a6ff" xml:space="preserve"> /   .&apos;                    &apos;.   \ </text>
-  <text x="26" y="154" class="ascii" fill="#79c0ff" xml:space="preserve"> |  |      .----------.      |  | </text>
-  <text x="26" y="174" class="ascii" fill="#58a6ff" xml:space="preserve"> |  |     /   .----.   \     |  | </text>
-  <text x="26" y="194" class="ascii" fill="#79c0ff" xml:space="preserve"> |  |     |  |      |  |     |  | </text>
-  <text x="26" y="214" class="ascii" fill="#58a6ff" xml:space="preserve"> |  |    .--------------.    |  | </text>
-  <text x="26" y="234" class="ascii" fill="#79c0ff" xml:space="preserve"> |  |    |  &gt;_ RED/DEV  |    |  | </text>
-  <text x="26" y="254" class="ascii" fill="#58a6ff" xml:space="preserve"> |  |    |  [########]  |    |  | </text>
-  <text x="26" y="274" class="ascii" fill="#79c0ff" xml:space="preserve"> |  |    &apos;--------------&apos;    |  | </text>
-  <text x="26" y="294" class="ascii" fill="#58a6ff" xml:space="preserve"> |  |                        |  | </text>
-  <text x="26" y="314" class="ascii" fill="#79c0ff" xml:space="preserve">  \  \   nmap | burp | py   /  /  </text>
-  <text x="26" y="334" class="ascii" fill="#58a6ff" xml:space="preserve">   \  &apos;.                  .&apos;  /   </text>
-  <text x="26" y="354" class="ascii" fill="#79c0ff" xml:space="preserve">    &apos;.  &apos;-.            .-&apos;  .&apos;    </text>
-  <text x="26" y="374" class="ascii" fill="#58a6ff" xml:space="preserve">      &apos;.   &apos;-.      .-&apos;   .&apos;      </text>
-  <text x="26" y="394" class="ascii" fill="#79c0ff" xml:space="preserve">        &apos;-.   &apos;-..-&apos;   .-&apos;        </text>
-  <text x="26" y="414" class="ascii" fill="#58a6ff" xml:space="preserve">           &apos;-.      .-&apos;           </text>
-  <text x="26" y="434" class="ascii" fill="#79c0ff" xml:space="preserve">              &apos;-..-&apos;              </text>
+  <text x="26" y="92" class="ascii" fill="#58a6ff" xml:space="preserve"><tspan fill="#58a6ff">  </tspan><tspan fill="#c9d1d9">/\        .--------.        /\  </tspan></text>
+  <text x="26" y="108" class="ascii" fill="#79c0ff" xml:space="preserve"><tspan fill="#79c0ff"> </tspan><tspan fill="#c9d1d9">/  \____.-&apos;  ======  &apos;-.____/  \ </tspan></text>
+  <text x="26" y="124" class="ascii" fill="#58a6ff" xml:space="preserve"><tspan fill="#58a6ff"> </tspan><tspan fill="#c9d1d9">|  /====.              .====\  | </tspan></text>
+  <text x="26" y="140" class="ascii" fill="#79c0ff" xml:space="preserve"><tspan fill="#79c0ff"> </tspan><tspan fill="#c9d1d9">\  |</tspan><tspan fill="#388bfd">::::       </tspan><tspan fill="#e3b341">/\       </tspan><tspan fill="#388bfd">::::</tspan><tspan fill="#c9d1d9">|  / </tspan></text>
+  <text x="26" y="156" class="ascii" fill="#58a6ff" xml:space="preserve"><tspan fill="#58a6ff">  </tspan><tspan fill="#c9d1d9">| |</tspan><tspan fill="#388bfd">::::      </tspan><tspan fill="#e3b341">/__\      </tspan><tspan fill="#388bfd">::::</tspan><tspan fill="#c9d1d9">| |  </tspan></text>
+  <text x="26" y="172" class="ascii" fill="#79c0ff" xml:space="preserve"><tspan fill="#79c0ff">  </tspan><tspan fill="#c9d1d9">| |</tspan><tspan fill="#388bfd">::::     </tspan><tspan fill="#e3b341">/\  /\     </tspan><tspan fill="#388bfd">::::</tspan><tspan fill="#c9d1d9">| |  </tspan></text>
+  <text x="26" y="188" class="ascii" fill="#58a6ff" xml:space="preserve"><tspan fill="#58a6ff">  </tspan><tspan fill="#c9d1d9">| |</tspan><tspan fill="#388bfd">::::    </tspan><tspan fill="#e3b341">/__\/__\    </tspan><tspan fill="#388bfd">::::</tspan><tspan fill="#c9d1d9">| |  </tspan></text>
+  <text x="26" y="204" class="ascii" fill="#79c0ff" xml:space="preserve"><tspan fill="#79c0ff">  </tspan><tspan fill="#c9d1d9">| |</tspan><tspan fill="#388bfd">::::                ::::</tspan><tspan fill="#c9d1d9">| |  </tspan></text>
+  <text x="26" y="220" class="ascii" fill="#58a6ff" xml:space="preserve"><tspan fill="#58a6ff">  </tspan><tspan fill="#c9d1d9">| |</tspan><tspan fill="#388bfd">:</tspan><tspan fill="#f85149">\  \    .____.    /  /</tspan><tspan fill="#388bfd">:</tspan><tspan fill="#c9d1d9">| |  </tspan></text>
+  <text x="26" y="236" class="ascii" fill="#79c0ff" xml:space="preserve"><tspan fill="#79c0ff">  </tspan><tspan fill="#c9d1d9">| |</tspan><tspan fill="#388bfd">::</tspan><tspan fill="#f85149">\  \__// \/ \\__/  /</tspan><tspan fill="#388bfd">::</tspan><tspan fill="#c9d1d9">| |  </tspan></text>
+  <text x="26" y="252" class="ascii" fill="#58a6ff" xml:space="preserve"><tspan fill="#58a6ff">  </tspan><tspan fill="#c9d1d9">| |</tspan><tspan fill="#388bfd">:::</tspan><tspan fill="#f85149">\  ___  /\  ___  /</tspan><tspan fill="#388bfd">:::</tspan><tspan fill="#c9d1d9">| |  </tspan></text>
+  <text x="26" y="268" class="ascii" fill="#79c0ff" xml:space="preserve"><tspan fill="#79c0ff">  </tspan><tspan fill="#c9d1d9">| |</tspan><tspan fill="#388bfd">::::</tspan><tspan fill="#f85149">\____\ || /____/</tspan><tspan fill="#388bfd">::::</tspan><tspan fill="#c9d1d9">| |  </tspan></text>
+  <text x="26" y="284" class="ascii" fill="#58a6ff" xml:space="preserve"><tspan fill="#58a6ff">   </tspan><tspan fill="#c9d1d9">\ \</tspan><tspan fill="#388bfd">:::::   </tspan><tspan fill="#f85149">\ \/ /   </tspan><tspan fill="#388bfd">:::::</tspan><tspan fill="#c9d1d9">/ /   </tspan></text>
+  <text x="26" y="300" class="ascii" fill="#79c0ff" xml:space="preserve"><tspan fill="#79c0ff">    </tspan><tspan fill="#c9d1d9">\ \</tspan><tspan fill="#388bfd">:::::   </tspan><tspan fill="#f85149">/  \   </tspan><tspan fill="#388bfd">:::::</tspan><tspan fill="#c9d1d9">/ /    </tspan></text>
+  <text x="26" y="316" class="ascii" fill="#58a6ff" xml:space="preserve"><tspan fill="#58a6ff">     </tspan><tspan fill="#c9d1d9">\ \</tspan><tspan fill="#388bfd">::::: </tspan><tspan fill="#f85149">/ /\ \ </tspan><tspan fill="#388bfd">:::::</tspan><tspan fill="#c9d1d9">/ /     </tspan></text>
+  <text x="26" y="332" class="ascii" fill="#79c0ff" xml:space="preserve"><tspan fill="#79c0ff">      </tspan><tspan fill="#c9d1d9">\ \</tspan><tspan fill="#388bfd">::::        ::::</tspan><tspan fill="#c9d1d9">/ /      </tspan></text>
+  <text x="26" y="348" class="ascii" fill="#58a6ff" xml:space="preserve"><tspan fill="#58a6ff">       </tspan><tspan fill="#c9d1d9">\ \</tspan><tspan fill="#388bfd">:::  </tspan><tspan fill="#e3b341">____  </tspan><tspan fill="#388bfd">:::</tspan><tspan fill="#c9d1d9">/ /       </tspan></text>
+  <text x="26" y="364" class="ascii" fill="#79c0ff" xml:space="preserve"><tspan fill="#79c0ff">        </tspan><tspan fill="#c9d1d9">\ \</tspan><tspan fill="#388bfd">::  </tspan><tspan fill="#e3b341">\  /  </tspan><tspan fill="#388bfd">::</tspan><tspan fill="#c9d1d9">/ /        </tspan></text>
+  <text x="26" y="380" class="ascii" fill="#58a6ff" xml:space="preserve"><tspan fill="#58a6ff">         </tspan><tspan fill="#c9d1d9">\ \</tspan><tspan fill="#388bfd">:   </tspan><tspan fill="#e3b341">\/   </tspan><tspan fill="#388bfd">:</tspan><tspan fill="#c9d1d9">/ /         </tspan></text>
+  <text x="26" y="396" class="ascii" fill="#79c0ff" xml:space="preserve"><tspan fill="#79c0ff">          </tspan><tspan fill="#c9d1d9">\ \        / /          </tspan></text>
+  <text x="26" y="412" class="ascii" fill="#58a6ff" xml:space="preserve"><tspan fill="#58a6ff">           </tspan><tspan fill="#c9d1d9">\ &apos;.    .&apos; /           </tspan></text>
+  <text x="26" y="428" class="ascii" fill="#79c0ff" xml:space="preserve"><tspan fill="#79c0ff">            </tspan><tspan fill="#c9d1d9">&apos;-. \/ .-&apos;            </tspan></text>
+  <text x="26" y="444" class="ascii" fill="#58a6ff" xml:space="preserve"><tspan fill="#58a6ff">               </tspan><tspan fill="#c9d1d9">&apos;..&apos;               </tspan></text>
 
   <!-- Right column: Profile & GitHub stats -->
   <text x="344" y="94" class="bold" fill="#58a6ff" xml:space="preserve">rafaelcnoleto<tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">github</tspan></text>

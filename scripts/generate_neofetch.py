@@ -32,6 +32,12 @@ THEMES: dict[str, dict[str, Any]] = {
         "accent2": "#3fb950",
         "ascii": "#58a6ff",
         "ascii_alt": "#79c0ff",
+        "ascii_colors": {
+            "S": "#c9d1d9",
+            "B": "#388bfd",
+            "G": "#e3b341",
+            "R": "#f85149",
+        },
         "palette_row1": [
             "#21262d",
             "#ff7b72",
@@ -63,6 +69,12 @@ THEMES: dict[str, dict[str, Any]] = {
         "accent2": "#1a7f37",
         "ascii": "#0969da",
         "ascii_alt": "#0550ae",
+        "ascii_colors": {
+            "S": "#57606a",
+            "B": "#0969da",
+            "G": "#9a6700",
+            "R": "#cf222e",
+        },
         "palette_row1": [
             "#24292f",
             "#cf222e",
@@ -378,7 +390,7 @@ def get_ascii_art(
     """Return ASCII art lines according to configured ascii_mode."""
     mode = (ascii_mode_override or config.get("ascii_mode") or "static").strip().lower()
     width = int(config.get("ascii_width") or 34)
-    height = int(config.get("ascii_height") or 18)
+    height = int(config.get("ascii_height") or 23)
     charset = str(config.get("ascii_charset") or "@%#*+=-:. ")
     static_lines = list(config.get("static_ascii") or [])
 
@@ -471,11 +483,45 @@ def build_info_rows(config: dict[str, Any], stats: dict[str, Any]) -> list[tuple
     return [(k, v) for k, v in rows if v or k == "__DIVIDER__"]
 
 
+def render_colored_ascii_line(
+    line: str,
+    color_line: str | None,
+    color_map: dict[str, str],
+    default_color: str,
+) -> str:
+    """Render an ASCII art line with grouped <tspan> color runs when color codes are provided."""
+    if not color_line:
+        return xml_text(line)
+
+    padded_colors = color_line.ljust(len(line))[: len(line)]
+    spans: list[str] = []
+    run_color: str | None = None
+    run_chars: list[str] = []
+
+    for ch, code in zip(line, padded_colors):
+        resolved = color_map.get(code, default_color) if ch != " " else default_color
+        if run_color is None:
+            run_color = resolved
+            run_chars = [ch]
+        elif resolved == run_color or ch == " ":
+            run_chars.append(ch)
+        else:
+            spans.append(f'<tspan fill="{run_color}">{xml_text("".join(run_chars))}</tspan>')
+            run_color = resolved
+            run_chars = [ch]
+
+    if run_chars and run_color is not None:
+        spans.append(f'<tspan fill="{run_color}">{xml_text("".join(run_chars))}</tspan>')
+
+    return "".join(spans)
+
+
 def render_svg(
     config: dict[str, Any],
     stats: dict[str, Any],
     ascii_lines: list[str],
     theme_name: str,
+    ascii_color_lines: list[str] | None = None,
 ) -> str:
     """Render a Camo-safe pure SVG neofetch terminal card."""
     t = THEMES[theme_name]
@@ -483,7 +529,6 @@ def render_svg(
     host = str(config.get("host") or "github")
     header_id = f"{username}@{host}"
     window_title = f"{header_id}: ~ — neofetch"
-    prompt_line = f"{header_id}:~$ neofetch --github"
 
     info_rows = build_info_rows(config, stats)
 
@@ -491,9 +536,11 @@ def render_svg(
     ascii_x = 26
     info_x = 344
     start_y = 94
+    ascii_start_y = 92
+    ascii_line_step = 16
     line_step = 20
 
-    ascii_bottom = start_y + max(0, len(ascii_lines) - 1) * line_step
+    ascii_bottom = ascii_start_y + max(0, len(ascii_lines) - 1) * ascii_line_step
     # Header + separator + info_rows + gap + 2 palette rows
     info_line_count = 2 + len(info_rows)
     info_text_bottom = start_y + (info_line_count - 1) * line_step
@@ -501,7 +548,7 @@ def render_svg(
     palette_y2 = palette_y1 + 18
     palette_bottom = palette_y2 + 14
 
-    svg_height = max(ascii_bottom + 26, palette_bottom + 24)
+    svg_height = max(ascii_bottom + 24, palette_bottom + 24)
 
     lines_out: list[str] = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -520,7 +567,7 @@ def render_svg(
         ),
         "      .title { font-size: 12.5px; font-weight: 600; }",
         "      .bold { font-weight: 700; }",
-        "      .ascii { font-size: 13px; }",
+        "      .ascii { font-size: 13px; font-weight: 600; }",
         "    </style>",
         "  </defs>",
         "",
@@ -561,12 +608,21 @@ def render_svg(
         "  <!-- Left column: ASCII art -->",
     ]
 
+    ascii_color_map = t.get("ascii_colors") or {}
     for idx, ascii_line in enumerate(ascii_lines):
-        y = start_y + idx * line_step
-        color = t["ascii"] if idx % 2 == 0 else t["ascii_alt"]
+        y = ascii_start_y + idx * ascii_line_step
+        default_color = t["ascii"] if idx % 2 == 0 else t["ascii_alt"]
+        color_line = (
+            ascii_color_lines[idx]
+            if ascii_color_lines and idx < len(ascii_color_lines)
+            else None
+        )
+        inner_markup = render_colored_ascii_line(
+            ascii_line, color_line, ascii_color_map, default_color
+        )
         lines_out.append(
-            f'  <text x="{ascii_x}" y="{y}" class="ascii" fill="{color}" '
-            f'xml:space="preserve">{xml_text(ascii_line)}</text>'
+            f'  <text x="{ascii_x}" y="{y}" class="ascii" fill="{default_color}" '
+            f'xml:space="preserve">{inner_markup}</text>'
         )
 
     lines_out.append("")
@@ -698,6 +754,10 @@ def main() -> int:
         "light": output_dir / "light_mode.svg",
     }
 
+    active_mode = (args.ascii_mode or config.get("ascii_mode") or "static").strip().lower()
+    raw_color_lines = config.get("static_ascii_colors") if active_mode == "static" else None
+    ascii_color_lines = list(raw_color_lines) if raw_color_lines else None
+
     for theme_name, out_path in outputs.items():
         ascii_lines = get_ascii_art(
             config=config,
@@ -712,6 +772,7 @@ def main() -> int:
             stats=stats,
             ascii_lines=ascii_lines,
             theme_name=theme_name,
+            ascii_color_lines=ascii_color_lines,
         )
         out_path.write_text(svg_content, encoding="utf-8")
         validate_svg_xml(out_path)

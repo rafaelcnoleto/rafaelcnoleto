@@ -31,27 +31,57 @@
   "avatar_path": "assets/avatar.png",
   "avatar_url": "https://avatars.githubusercontent.com/u/132408446?v=4",
   "ascii_width": 34,
-  "ascii_height": 18,
+  "ascii_height": 23,
   "ascii_charset": "@%#*+=-:. ",
   "static_ascii": [
-    "    .------------------------.    ",
-    "  .'   ____________________   '.  ",
-    " /   .'                    '.   \\ ",
-    " |  |      .----------.      |  | ",
-    " |  |     /   .----.   \\     |  | ",
-    " |  |     |  |      |  |     |  | ",
-    " |  |    .--------------.    |  | ",
-    " |  |    |  >_ RED/DEV  |    |  | ",
-    " |  |    |  [########]  |    |  | ",
-    " |  |    '--------------'    |  | ",
-    " |  |                        |  | ",
-    "  \\  \\   nmap | burp | py   /  /  ",
-    "   \\  '.                  .'  /   ",
-    "    '.  '-.            .-'  .'    ",
-    "      '.   '-.      .-'   .'      ",
-    "        '-.   '-..-'   .-'        ",
-    "           '-.      .-'           ",
-    "              '-..-'              "
+    "  /\\        .--------.        /\\  ",
+    " /  \\____.-'  ======  '-.____/  \\ ",
+    " |  /====.              .====\\  | ",
+    " \\  |::::       /\\       ::::|  / ",
+    "  | |::::      /__\\      ::::| |  ",
+    "  | |::::     /\\  /\\     ::::| |  ",
+    "  | |::::    /__\\/__\\    ::::| |  ",
+    "  | |::::                ::::| |  ",
+    "  | |:\\  \\    .____.    /  /:| |  ",
+    "  | |::\\  \\__// \\/ \\\\__/  /::| |  ",
+    "  | |:::\\  ___  /\\  ___  /:::| |  ",
+    "  | |::::\\____\\ || /____/::::| |  ",
+    "   \\ \\:::::   \\ \\/ /   :::::/ /   ",
+    "    \\ \\:::::   /  \\   :::::/ /    ",
+    "     \\ \\::::: / /\\ \\ :::::/ /     ",
+    "      \\ \\::::        ::::/ /      ",
+    "       \\ \\:::  ____  :::/ /       ",
+    "        \\ \\::  \\  /  ::/ /        ",
+    "         \\ \\:   \\/   :/ /         ",
+    "          \\ \\        / /          ",
+    "           \\ '.    .' /           ",
+    "            '-. \\/ .-'            ",
+    "               '..'               "
+  ],
+  "static_ascii_colors": [
+    "  SS        SSSSSSSSSS        SS  ",
+    " SSSSSSSSSSS  SSSSSS  SSSSSSSSSSS ",
+    " S  SSSSSS              SSSSSS  S ",
+    " S  SBBBB       GG       BBBBS  S ",
+    "  S SBBBB      GGGG      BBBBS S  ",
+    "  S SBBBB     GG  GG     BBBBS S  ",
+    "  S SBBBB    GGGGGGGG    BBBBS S  ",
+    "  S SBBBB                BBBBS S  ",
+    "  S SBR  R    RRRRRR    R  RBS S  ",
+    "  S SBBR  RRRRR RR RRRRR  RBBS S  ",
+    "  S SBBBR  RRR  RR  RRR  RBBBS S  ",
+    "  S SBBBBRRRRRR RR RRRRRRBBBBS S  ",
+    "   S SBBBBB   R RR R   BBBBBS S   ",
+    "    S SBBBBB   R  R   BBBBBS S    ",
+    "     S SBBBBB R RR R BBBBBS S     ",
+    "      S SBBBB        BBBBS S      ",
+    "       S SBBB  GGGG  BBBS S       ",
+    "        S SBB  G  G  BBS S        ",
+    "         S SB   GG   BS S         ",
+    "          S S        S S          ",
+    "           S SS    SS S           ",
+    "            SSS SS SSS            ",
+    "               SSSS               "
   ],
   "links": {
     "github": "https://github.com/rafaelcnoleto",
@@ -59,23 +89,23 @@
     "email": "rafael89564@gmail.com"
   },
   "fallback_stats": {
-    "public_repos": 18,
-    "commits_last_year": null,
+    "public_repos": 19,
+    "commits_last_year": 22,
     "total_stars": 0,
     "followers": 4,
     "following": 2,
     "top_languages": [
       {
-        "name": "Java",
-        "pct": 76.5
-      },
-      {
         "name": "TypeScript",
-        "pct": 11.8
+        "pct": 55.0
       },
       {
-        "name": "JavaScript",
-        "pct": 11.8
+        "name": "Java",
+        "pct": 17.5
+      },
+      {
+        "name": "Python",
+        "pct": 15.3
       }
     ],
     "created_at": "2023-05-02T22:31:30Z"
