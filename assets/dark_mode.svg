@@ -55,11 +55,11 @@
   <text x="344" y="254" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Interests</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">Red Team Ops, Pentest, Automation &amp; Efficient Systems</tspan></text>
   <text x="344" y="274" fill="#8b949e" xml:space="preserve">-- GitHub Metrics --------------------</text>
   <text x="344" y="294" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Uptime   </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">3 years, 7 months</tspan></text>
-  <text x="344" y="314" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Repos    </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">18 public</tspan></text>
-  <text x="344" y="334" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Commits  </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">Sync via Action (needs token)</tspan></text>
+  <text x="344" y="314" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Repos    </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">19 public</tspan></text>
+  <text x="344" y="334" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Commits  </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">22 (last year)</tspan></text>
   <text x="344" y="354" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Stars    </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">0 total</tspan></text>
   <text x="344" y="374" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Followers</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">4 followers · 2 following</tspan></text>
-  <text x="344" y="394" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Top Langs</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">Java 76.5% · TypeScript 11.8% · JavaScript 11.8%</tspan></text>
+  <text x="344" y="394" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Top Langs</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">TypeScript 55.0% · Java 17.5% · Python 15.3%</tspan></text>
 
   <!-- Terminal color palette bar -->
   <rect x="344" y="412" width="26" height="14" rx="2" fill="#21262d"/>
