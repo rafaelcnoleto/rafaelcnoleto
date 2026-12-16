@@ -64,7 +64,7 @@
   <text x="344" y="334" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Commits  </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">23 (last year)</tspan></text>
   <text x="344" y="354" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Stars    </tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">0 total</tspan></text>
   <text x="344" y="374" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Followers</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">4 followers · 2 following</tspan></text>
-  <text x="344" y="394" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Top Langs</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">TypeScript 55.0% · Java 17.5% · Python 15.3%</tspan></text>
+  <text x="344" y="394" xml:space="preserve"><tspan class="bold" fill="#58a6ff">Top Langs</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#c9d1d9">TypeScript 54.8% · Java 17.5% · Python 15.5%</tspan></text>
 
   <!-- Terminal color palette bar -->
   <rect x="344" y="412" width="26" height="14" rx="2" fill="#21262d"/>
